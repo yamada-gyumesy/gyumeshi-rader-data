@@ -1,5 +1,13 @@
 [
   {
+    "campaign_id": "c_campain10",
+    "name": "推しごはん。",
+    "start_date": "2026-04-21 10:00",
+    "shops": [
+      "0000002181"
+    ]
+  },
+  {
     "campaign_id": "c_campain12",
     "name": "バニラシェイク",
     "start_date": "2026-04-21 10:00",
