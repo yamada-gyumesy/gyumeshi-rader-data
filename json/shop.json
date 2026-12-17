@@ -13385,7 +13385,7 @@
     "lat": 42.98154924874395,
     "lon": 141.55382396851599,
     "closing_date": null,
-    "opening_date": null,
+    "opening_date": "2026-12-24 10:00",
     "brands": [
       "matsunoya"
     ]
