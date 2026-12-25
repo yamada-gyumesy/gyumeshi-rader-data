@@ -295,8 +295,8 @@
     "name_roman": "YAMATO",
     "lat": 35.4694662189694,
     "lon": 139.46266454440348,
-    "closing_date": null,
-    "opening_date": null,
+    "closing_date": "2027-01-13 15:00",
+    "opening_date": "2027-01-26 15:00",
     "brands": []
   },
   {
@@ -1493,8 +1493,8 @@
     "name_roman": "NISHITOKOROZAWA",
     "lat": 35.79651209763009,
     "lon": 139.45463215208719,
-    "closing_date": null,
-    "opening_date": null,
+    "closing_date": "2027-01-12 15:00",
+    "opening_date": "2027-01-26 15:00",
     "brands": [
       "matsunoya"
     ]
@@ -3425,8 +3425,8 @@
     "name_roman": "TANMACHI",
     "lat": 35.47485547824986,
     "lon": 139.62500881370138,
-    "closing_date": null,
-    "opening_date": null,
+    "closing_date": "2027-01-13 15:00",
+    "opening_date": "2027-01-28 15:00",
     "brands": []
   },
   {
@@ -6377,8 +6377,8 @@
     "name_roman": "HARIMACHOU",
     "lat": 34.723806720852934,
     "lon": 134.86812245214972,
-    "closing_date": null,
-    "opening_date": null,
+    "closing_date": "2027-01-12 15:00",
+    "opening_date": "2027-01-25 15:00",
     "brands": []
   },
   {
